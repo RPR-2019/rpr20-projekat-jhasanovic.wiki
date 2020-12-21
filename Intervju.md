@@ -1,4 +1,4 @@
-RPR projekat - Dodijeljena tema: "Aplikacija za apoteku"
+##  RPR projekat - Dodijeljena tema: "Aplikacija za apoteku"
 
 
 **-Kome je aplikacija za apoteku prvenstveno namijenjena?**
