@@ -1,5 +1,6 @@
 RPR projekat - Dodijeljena tema: "Aplikacija za apoteku"
 
+
 **-Kome je aplikacija za apoteku prvenstveno namijenjena?**
 
 **-Koji su to podaci koje želite obrađivati? Da li ti podaci trebaju zadovoljavati neke posebne uvjete i ograničenja?**
