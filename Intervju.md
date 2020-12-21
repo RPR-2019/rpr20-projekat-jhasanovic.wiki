@@ -6,9 +6,9 @@
 
 **-Koje su to funkcionalnosti koje aplikacija mora implementirati?**
 
-**-Da li aplikaciji treba moći pristupiti više različitih kategorija korisnika sa različitim pravima pristupa? Ukoliko je odgovor potvrdan, koje su to kategorije korisnika i kojim podacima smije pristupati svaki od njih? Da li korisnik sa najnižim pravom pristupa treba "znati" za korisnike sa višim pravima pristupa?**
+**-Da li aplikaciji treba moći pristupiti više različitih kategorija korisnika sa različitim pravima pristupa? (Primjer: administrator, uposlenik, kupac) Ukoliko je odgovor potvrdan, koje su to kategorije korisnika i kojim podacima smije pristupati svaki od njih? Da li korisnik sa najnižim pravom pristupa treba "znati" za korisnike sa višim pravima pristupa?**
 
-**-Da li želite imati mogućnost kreiranja izvještaja kroz aplikaciju?**
+**-Da li želite imati mogućnost kreiranja izvještaja kroz aplikaciju? Da li je potrebno dobiti izvještaj o transakciji nakon što je transakcija obavljena?**
 
 **-Da li imate neke posebne zahtjeve ili preference po pitanju izgleda korisničkog sučelja aplikacije?**
 
