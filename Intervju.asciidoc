@@ -16,4 +16,4 @@ Ukoliko je odgovor potvrdan, koje su to kategorije korisnika i kojim podacima sm
 
 **-Da li imate neke posebne zahtjeve ili preference po pitanju izgleda korisničkog sučelja aplikacije?**
 
-**-U slučaju da prethodnim pitanjima nisu pokrivene sve funkcionalnosti za koje smatrate da aplikacija mora imati, molimo da ih navedete ovdje.**
+**-U slučaju da prethodnim pitanjima nisu pokrivene sve funkcionalnosti za koje smatrate da aplikacija mora imati, molim da ih navedete ovdje.**
