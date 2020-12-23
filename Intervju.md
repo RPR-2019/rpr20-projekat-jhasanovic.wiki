@@ -9,7 +9,9 @@
 
 **-Da li aplikaciji treba moći pristupiti više različitih kategorija korisnika sa različitim pravima pristupa? (Primjer: administrator, uposlenik, kupac) Ukoliko je odgovor potvrdan, koje su to kategorije korisnika i kojim podacima smije pristupati svaki od njih? Da li korisnik sa najnižim pravom pristupa treba "znati" za korisnike sa višim pravima pristupa?**
 
-**-Da li želite imati mogućnost kreiranja izvještaja kroz aplikaciju? Da li je potrebno dobiti izvještaj o transakciji nakon što je transakcija obavljena?**
+**-Ako sistem treba moći koristiti više kategorija korisnika, koji su to podaci koje skladištimo o svakom od njih? Da li pristup sistemu korisniku treba biti omogućen samo nakon unosa pristupnih podataka (korisničkog imena i lozinke)?**
+
+**-Da li želite imati mogućnost kreiranja izvještaja kroz aplikaciju? Da li je potrebno dobiti izvještaj o nekoj transakciji nakon što je ona obavljena?**
 
 **-Da li imate neke posebne zahtjeve ili preference po pitanju izgleda korisničkog sučelja aplikacije?**
 
