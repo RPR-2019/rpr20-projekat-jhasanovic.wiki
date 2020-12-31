@@ -17,3 +17,15 @@ Ukoliko je odgovor potvrdan, koje su to kategorije korisnika i kojim podacima sm
 **-Da li imate neke posebne zahtjeve ili preference po pitanju izgleda korisničkog sučelja aplikacije?**
 
 **-U slučaju da prethodnim pitanjima nisu pokrivene sve funkcionalnosti za koje smatrate da aplikacija mora imati, molim da ih navedete ovdje.**
+
+##Odgovori:
+**-Namijenjena je uposlenicima apoteke.**
+**-Podaci koje želimo čuvati su: Kod lijeka, Ime lijeka, Proizvođač lijeka, Opis lijeka, Sastav lijeka, Farmaceutski oblik lijeka, Način upotrebe lijeka, Napomene uz lijek, Količina lijeka u apoteci, Namjena lijeka. **
+**-Aplikacija treba implementirati pretragu po svim poljima, pri čemu treba imati brzu pretragu po namjeni lijeka. Treba imati način prolaska kroz sve lijekove. Ažuriranje lijekova, kao i brisanje lijekova treba biti podržano. Izvještavanje o stanju lijekova je potrebno. Također, ukoliko se desi da želimo prenijeti sve podatke na drugi neki računar, potrebno je osigurati način da se to može uraditi bez Vaše intervencije.**
+**-Aplikaciji mogu pristupiti uposlenici. Nema drugog prava pristupa. Aplikacija nije namijenjena pacijentima/klijentima.**
+**-Potrebno je držati podatke o tome ko je kada prodao određeni artikal, pri čemu se cijena ne treba navoditi. Ovo naravno treba se moći isprintati kao izvještaj za svaki dan. Da. Pri čemu osoba sa username-om "root" i passwordom "1q2w3e4r" ima privilegije da kreira drugim osobama račune za pristup**
+**-Da. Navedeni su svi izvještaji u gornjem dijelu.**
+**-Nemamo**
+**-Pokriveno je sve.**
+
+Tarik Sijerčić
